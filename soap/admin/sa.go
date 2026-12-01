@@ -16,10 +16,13 @@ type SearchOptions struct {
 	SortBy        string
 	SortAscending bool
 	// Limit is the maximum number of accounts to return; 0 returns them all.
-	Limit      int
-	Offset     int
-	Verbose    bool
-	Attributes []string
+	Limit   int
+	Offset  int
+	Verbose bool
+	// ApplyDefaults makes the server add the values inherited from the COS
+	// and the global config to the attributes it returns.
+	ApplyDefaults bool
+	Attributes    []string
 }
 
 func SearchAccounts(conf map[string]string, opts SearchOptions) error {
@@ -62,7 +65,7 @@ func searchAccounts(zcs *zadmin.ZAdmin, opts SearchOptions) error {
 			pageSize = remaining
 		}
 
-		response, err := zcs.SearchDirectoryRequest(opts.Query, 1_000_000, pageSize, offset, opts.Domain, false, false, opts.SortBy, types, opts.SortAscending, attrs, false)
+		response, err := zcs.SearchDirectoryRequest(opts.Query, 1_000_000, pageSize, offset, opts.Domain, opts.ApplyDefaults, opts.ApplyDefaults, opts.SortBy, types, opts.SortAscending, attrs, false)
 
 		if err != nil {
 			return err
