@@ -3,8 +3,8 @@ package admin
 import (
 	"fmt"
 
-	"github.com/RaoH37/gosoap/zimbraAdmin"
-	"github.com/RaoH37/gosoap/zimbraCommon"
+	"github.com/RaoH37/gosoap/v2/zimbraAdmin"
+	"github.com/RaoH37/gosoap/v2/zimbraCommon"
 )
 
 func GetAllCalendarResources(conf map[string]string, domain string, attributes []string) error {

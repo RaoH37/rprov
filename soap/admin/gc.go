@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/RaoH37/gosoap/zimbraCommon"
+	"github.com/RaoH37/gosoap/v2/zimbraCommon"
 )
 
 func GetCos(conf map[string]string, key string, attributes []string) error {

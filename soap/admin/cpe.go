@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/RaoH37/gosoap/zimbraCommon"
+	"github.com/RaoH37/gosoap/v2/zimbraCommon"
 )
 
 func ChangePrimaryEmail(conf map[string]string, key string, newName string) error {

@@ -3,7 +3,7 @@ package admin
 import (
 	"errors"
 
-	"github.com/RaoH37/gosoap/zadmin"
+	"github.com/RaoH37/gosoap/v2/zadmin"
 )
 
 type session struct {

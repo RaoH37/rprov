@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/RaoH37/gosoap/zadmin"
-	"github.com/RaoH37/gosoap/zimbraAdmin"
-	"github.com/RaoH37/gosoap/zimbraCommon"
+	"github.com/RaoH37/gosoap/v2/zadmin"
+	"github.com/RaoH37/gosoap/v2/zimbraAdmin"
+	"github.com/RaoH37/gosoap/v2/zimbraCommon"
 )
 
 type SearchOptions struct {
